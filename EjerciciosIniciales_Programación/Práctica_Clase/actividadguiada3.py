@@ -1,14 +1,21 @@
-#calcular longitud y área de un círculo
+#CORREGIDO
 import math
-var_radio = float(input("Introduce el radio del círculo: "))
 
-var_area = math.pi * 2 ** var_radio
-var_longitud = 2 * math.pi * var_radio
+radio = float(input("Introduce el valor del radio del círculo: "))
 
-print(var_area)
-print(var_longitud)
+area = math.pi * radio ** 2
+longitud = 2 * math.pi * radio
 
+print(f"El área del círculo es: {area:.2f}")
+print(f"La longitud del círculo es: {longitud:.2f}")
 
-#redondear con dos métodos: round y f
-#cuál de los dos métodos de math me gustaría que utilizase para redondear mi media
-#printear los resultados por pantalla
+#Redondear con los dos métodos
+#Qué dos metodos de redondeo utiliza la libreria math?
+#Escoger uno de los métodos de print
+
+#Métodos de redondeo:
+print(round(area, 2))
+print(f" el resultado es: {area:.2f}")
+print(math.ceil(area))
+print(math.floor(area))
+
