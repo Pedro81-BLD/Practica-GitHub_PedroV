@@ -11,18 +11,3 @@ if variable1>=1 and variable1<=5:
         print("Te has equivocado")
 else:
     variable1=int(input("Introduce un número del 1 al 5: "))
-
-
-#Con otras funciones
-import random
-numero_aleatorio = random.randint(1, 5)
-variable1=int(input("Introduce un número del 1 al 5: "))
-
-if variable1 in "12345":
-
-    if int(variable1)==numero_aleatorio:
-        print("Has acertado")
-    else:
-        print("Te has equivocado")
-else:
-    variable1=int(input("Introduce un número del 1 al 5: "))
