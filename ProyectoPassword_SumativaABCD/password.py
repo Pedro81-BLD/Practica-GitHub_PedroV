@@ -12,7 +12,7 @@ print("Posició 7: un dels següents símbols &, /, #.")
 print("Posició 8: un número menor o igual que 5.")
 
 # En aquesta línia demano a l'usuari que introdueixi una paraula clau i la guardo a la variable password.
-password = input("Introdueix una paraula clau: ")
+password = input("Introdueix una paraula clau: ").strip()
 
 # En aquestes 4 línies mesuro la longitud de la contrasenya (variable password) amb la funció len(); si la longitud de la contrasenya (guardada a la variable longitud_password) és incorrecta, el programa mostra el missatge d'error i acaba la validació, i si és correcta, comença la validació de tots els caràcters.
 longitud_password = len(password)
