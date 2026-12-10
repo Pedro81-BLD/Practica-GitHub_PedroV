@@ -1,5 +1,5 @@
 print("INSTRUCCIONS")
-print("La teva contrasenya ha de tenir una longitud entre 6 i 8 caràcters (ambós inclosos).")
+print("La teva contrasenya ha de tenir una longitud entre 6 i 8 caràcters (ambdós inclosos).")
 print("Forçar els següents valors segons la posició indicada:")
 print("Posició 1: número major o igual que 1 i menor o igual que 5")
 print("Posició 2: una lletra minúscula.")
