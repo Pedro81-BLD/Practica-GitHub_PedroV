@@ -2,7 +2,7 @@
 frase = "A quién madruga Dios ayuda."
 frase_minuscula = frase.lower()
 
-palabra1 = "madrugada"
+palabra1 = "madruga"
 indice1 = frase_minuscula.find(palabra1.lower())
 if indice1 != -1:
     print(f"La palabra está en la frase y está en el índice {indice1}")
