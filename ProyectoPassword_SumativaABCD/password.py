@@ -40,7 +40,7 @@ if not password[5] in "6789":
 if longitud_password >= 7 and password[6] not in "&/#":
     errors += "Error en el caràcter 7. "
 
-if longitud_password >= 8 and password[7] not in "012345":
+if longitud_password >= 8 and password[7] not in "12345":
     errors += "Error en el caràcter 8. "
 
 if errors == "":
